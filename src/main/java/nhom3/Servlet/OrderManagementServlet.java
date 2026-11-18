@@ -21,6 +21,12 @@ public class OrderManagementServlet extends HttpServlet {
     private ThanhtoanDao thanhtoanDao = new ThanhtoanDao();
     private SanphamDao sanphamDao = new SanphamDao();
 
+    public void setHoadonDao(HoadonDao hoadonDao) { this.hoadonDao = hoadonDao; }
+    public void setHdctDao(HoadonCTDao hdctDao) { this.hdctDao = hdctDao; }
+    public void setUsersDao(UsersDao usersDao) { this.usersDao = usersDao; }
+    public void setThanhtoanDao(ThanhtoanDao thanhtoanDao) { this.thanhtoanDao = thanhtoanDao; }
+    public void setSanphamDao(SanphamDao sanphamDao) { this.sanphamDao = sanphamDao; }
+
     @Override
     protected void doGet(
             HttpServletRequest request,

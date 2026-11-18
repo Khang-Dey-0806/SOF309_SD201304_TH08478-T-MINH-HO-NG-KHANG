@@ -30,6 +30,15 @@ public class AddToCartServlet extends HttpServlet {
 	 */
 	private static final long serialVersionUID = 1L;
 
+    private SanphamDao sanphamDao     = new SanphamDao();
+    private GiohangDao giohangDao     = new GiohangDao();
+    private GiohangCTDao giohangCTDao = new GiohangCTDao();
+
+    // Dependency Injection tối thiểu cho Unit Test
+    public void setSanphamDao(SanphamDao sanphamDao) { this.sanphamDao = sanphamDao; }
+    public void setGiohangDao(GiohangDao giohangDao) { this.giohangDao = giohangDao; }
+    public void setGiohangCTDao(GiohangCTDao giohangCTDao) { this.giohangCTDao = giohangCTDao; }
+
 	@Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
@@ -55,10 +64,6 @@ public class AddToCartServlet extends HttpServlet {
             response.sendRedirect("index.jsp?error=Tham+so+khong+hop+le");
             return;
         }
- 
-        SanphamDao sanphamDao     = new SanphamDao();
-        GiohangDao giohangDao     = new GiohangDao();
-        GiohangCTDao giohangCTDao = new GiohangCTDao();
  
         // Kiem tra san pham ton tai
         Sanpham sp = sanphamDao.getById(maSP);

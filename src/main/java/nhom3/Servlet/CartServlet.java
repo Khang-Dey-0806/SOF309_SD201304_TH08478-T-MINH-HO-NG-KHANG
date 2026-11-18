@@ -34,6 +34,15 @@ public class CartServlet extends HttpServlet {
 	 */
 	private static final long serialVersionUID = 1L;
 
+    private GiohangDao giohangDao = new GiohangDao();
+    private GiohangCTDao giohangCTDao = new GiohangCTDao();
+    private SanphamDao sanphamDao = new SanphamDao();
+
+    // Dependency Injection tối thiểu cho Unit Test
+    public void setGiohangDao(GiohangDao giohangDao) { this.giohangDao = giohangDao; }
+    public void setGiohangCTDao(GiohangCTDao giohangCTDao) { this.giohangCTDao = giohangCTDao; }
+    public void setSanphamDao(SanphamDao sanphamDao) { this.sanphamDao = sanphamDao; }
+
 	@Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
@@ -47,10 +56,6 @@ public class CartServlet extends HttpServlet {
             response.sendRedirect("login.jsp?message=Vui+long+dang+nhap+truoc");
             return;
         }
-
-        GiohangDao    giohangDao    = new GiohangDao();
-        GiohangCTDao  giohangCTDao  = new GiohangCTDao();
-        SanphamDao    sanphamDao    = new SanphamDao();
 
         int maKH = user.getMaKH();
 

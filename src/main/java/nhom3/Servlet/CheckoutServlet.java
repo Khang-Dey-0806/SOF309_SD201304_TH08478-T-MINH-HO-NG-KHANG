@@ -28,6 +28,22 @@ import nhom3.Model.Users;
 @WebServlet("/CheckoutServlet")
 public class CheckoutServlet extends HttpServlet {
 
+    private GiohangDao giohangDao = new GiohangDao();
+    private GiohangCTDao giohangCTDao = new GiohangCTDao();
+    private SanphamDao sanphamDao = new SanphamDao();
+    private KhuyenmaiDao khuyenmaiDao = new KhuyenmaiDao();
+    private HoadonDao hoadonDao = new HoadonDao();
+    private HoadonCTDao hoadonCTDao = new HoadonCTDao();
+    private ThanhtoanDao thanhtoanDao = new ThanhtoanDao();
+
+    public void setGiohangDao(GiohangDao giohangDao) { this.giohangDao = giohangDao; }
+    public void setGiohangCTDao(GiohangCTDao giohangCTDao) { this.giohangCTDao = giohangCTDao; }
+    public void setSanphamDao(SanphamDao sanphamDao) { this.sanphamDao = sanphamDao; }
+    public void setKhuyenmaiDao(KhuyenmaiDao khuyenmaiDao) { this.khuyenmaiDao = khuyenmaiDao; }
+    public void setHoadonDao(HoadonDao hoadonDao) { this.hoadonDao = hoadonDao; }
+    public void setHoadonCTDao(HoadonCTDao hoadonCTDao) { this.hoadonCTDao = hoadonCTDao; }
+    public void setThanhtoanDao(ThanhtoanDao thanhtoanDao) { this.thanhtoanDao = thanhtoanDao; }
+
     // =====================================================
     // HIỂN THỊ TRANG CHECKOUT
     // =====================================================
@@ -46,10 +62,6 @@ public class CheckoutServlet extends HttpServlet {
             response.sendRedirect("login.jsp");
             return;
         }
-
-        GiohangDao giohangDao = new GiohangDao();
-        GiohangCTDao giohangCTDao = new GiohangCTDao();
-        SanphamDao sanphamDao = new SanphamDao();
 
         Giohang gh =
                 giohangDao.getActiveByKhachHang(
@@ -74,9 +86,6 @@ public class CheckoutServlet extends HttpServlet {
         // =====================================================
         // DANH SÁCH KHUYẾN MÃI
         // =====================================================
-
-        KhuyenmaiDao khuyenmaiDao =
-                new KhuyenmaiDao();
 
         List<Khuyenmai> kmList =
                 khuyenmaiDao.getAllActive();

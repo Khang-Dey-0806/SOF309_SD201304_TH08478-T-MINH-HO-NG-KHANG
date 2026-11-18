@@ -19,6 +19,11 @@ public class KhuyenmaiServlet extends HttpServlet {
 
     private KhuyenmaiDao dao = new KhuyenmaiDao();
 
+    // Dependency Injection tối thiểu cho Unit Test
+    public void setDao(KhuyenmaiDao dao) {
+        this.dao = dao;
+    }
+
     @Override
     protected void doGet(HttpServletRequest request,
             HttpServletResponse response)

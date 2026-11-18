@@ -18,6 +18,11 @@ public class RegisterServlet extends HttpServlet {
 
     private UsersDao usersDao = new UsersDao();
 
+    // Dependency Injection tối thiểu cho Unit Test
+    public void setUsersDao(UsersDao usersDao) {
+        this.usersDao = usersDao;
+    }
+
     @Override
     protected void doPost(HttpServletRequest request,
             HttpServletResponse response)

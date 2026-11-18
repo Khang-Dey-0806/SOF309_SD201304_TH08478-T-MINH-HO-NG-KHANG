@@ -29,6 +29,10 @@ public class SanphamServlet extends HttpServlet {
     private DanhgiaDao danhgiaDao = new DanhgiaDao();
     private HoadonCTDao hoadonCTDao = new HoadonCTDao();
 
+    public void setDao(SanphamDao dao) { this.dao = dao; }
+    public void setDanhgiaDao(DanhgiaDao danhgiaDao) { this.danhgiaDao = danhgiaDao; }
+    public void setHoadonCTDao(HoadonCTDao hoadonCTDao) { this.hoadonCTDao = hoadonCTDao; }
+
     @Override
     protected void doGet(HttpServletRequest request,
             HttpServletResponse response)

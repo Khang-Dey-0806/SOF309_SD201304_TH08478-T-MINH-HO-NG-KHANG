@@ -19,6 +19,10 @@ import nhom3.Utils.MailUtil;
 	    private UsersDao usersDao =
 	            new UsersDao();
 
+	    public void setUsersDao(UsersDao usersDao) {
+	        this.usersDao = usersDao;
+	    }
+
 	    @Override
 	    protected void doPost(
 	            HttpServletRequest request,

@@ -18,6 +18,10 @@ public class LogoutServlet extends HttpServlet {
 
     private NhatkyDao nhatkyDao = new NhatkyDao();
 
+    public void setNhatkyDao(NhatkyDao nhatkyDao) {
+        this.nhatkyDao = nhatkyDao;
+    }
+
     @Override
     protected void doGet(HttpServletRequest request,
             HttpServletResponse response)

@@ -26,8 +26,11 @@ public class DanhgiaServlet extends HttpServlet {
 
     private static final long serialVersionUID = 1L;
 
-    private final DanhgiaDao danhgiaDao = new DanhgiaDao();
-    private final HoadonCTDao hoadonCTDao = new HoadonCTDao();
+    private DanhgiaDao danhgiaDao = new DanhgiaDao();
+    private HoadonCTDao hoadonCTDao = new HoadonCTDao();
+
+    public void setDanhgiaDao(DanhgiaDao danhgiaDao) { this.danhgiaDao = danhgiaDao; }
+    public void setHoadonCTDao(HoadonCTDao hoadonCTDao) { this.hoadonCTDao = hoadonCTDao; }
 
     @Override
     protected void doPost(HttpServletRequest request,
