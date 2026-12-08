@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Thêm sản phẩm</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f5f5; padding: 30px; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input[type="text"], input[type="number"], select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        textarea { height: 80px; }
+        .btn { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
+        .btn-primary { background: #2563eb; color: white; }
+        .btn-secondary { background: #6b7280; color: white; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Thêm sản phẩm mới</h2>
+    <form action="EmployeeSanphamServlet" method="post" id="productForm">
+        <div class="form-group">
+            <label>Tên sản phẩm *</label>
+            <input type="text" name="tenSP" required>
+        </div>
+        <div class="form-group">
+            <label>Giá bán</label>
+            <input type="number" name="giaThanh" required>
+        </div>
+        <div class="form-group">
+            <label>Số lượng</label>
+            <input type="number" name="soLuong" required>
+        </div>
+        <div class="form-group">
+            <label>Danh mục</label>
+            <select name="maDM">
+                <option value="1">Bàn phím cơ</option>
+                <option value="2">Chuột Gaming</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Khuyến mãi</label>
+            <select name="maKM">
+                <option value="0">Không áp dụng</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Nguồn gốc</label>
+            <input type="text" name="nguonGoc">
+        </div>
+        <div class="form-group">
+            <label>URL Hình ảnh</label>
+            <input type="text" id="urlHinhAnh" name="urlHinhAnh">
+        </div>
+        <div class="form-group">
+            <label>Mô tả</label>
+            <textarea name="moTa"></textarea>
+        </div>
+        <div class="form-group">
+            <label><input type="checkbox" id="trangThai" name="trangThai" checked> Đang bán</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Thêm sản phẩm</button>
+        <a href="product.html" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>
+<script>
+document.getElementById('productForm').onsubmit = function(e) {
+    e.preventDefault();
+    var name = encodeURIComponent(document.querySelector('input[name="tenSP"]').value);
+    window.location.href = 'product.html?added=' + name;
+};
+</script>
+</body>
+</html>

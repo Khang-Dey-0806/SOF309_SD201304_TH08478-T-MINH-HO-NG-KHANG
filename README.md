@@ -77,6 +77,23 @@ git clone https://github.com/<tai-khoan-cua-ban>/SOF309_<MÃ_LỚP>_<MSSV>_<HoTe
 3. **[Y4] Viết Selenium UI Test:** Viết các class Page Object trong `src/test/java/.../ui/pages/` và kịch bản test trong `src/test/java/.../ui/tests/` (xem file mẫu `LoginPage.java` và `LoginTest.java`).
 4. **[Y6] Lưu minh chứng AI (Điểm A):** Ghi chép câu lệnh (prompt), code AI sinh và code bạn tự sửa vào các file trong thư mục `docs/ai-logs/`.
 
+### Chạy riêng từng bộ kiểm thử
+
+Từ thư mục dự án, chọn đúng bộ kiểm thử cần chạy:
+
+```bash
+# JUnit unit tests cho controllers/
+mvn test
+
+# Selenium UI tests viết bằng JUnit
+mvn -Pselenium test
+
+# TestNG suite được khai báo trong testng.xml
+mvn -Ptestng test
+```
+
+Để chạy Selenium hoặc TestNG với Chrome headless, thêm `-Dheadless=true`. Ảnh chụp lỗi từ TestNG được lưu trong `screenshots/`.
+
 ---
 
 ### 🔹 Bước 5: Đẩy bài lên GitHub & Nộp link

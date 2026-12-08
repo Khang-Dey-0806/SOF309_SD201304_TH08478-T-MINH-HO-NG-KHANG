@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập - HAKY TECH</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #eef3fb; padding: 40px; }
+        .container { max-width: 420px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .logo { font-size: 28px; font-weight: bold; margin-bottom: 20px; color: #0d1325; text-align: center; }
+        .logo span { color: #2f73ff; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 6px; font-weight: bold; font-size: 14px; }
+        input[type="text"], input[type="password"] { width: 100%; height: 42px; border: 1px solid #ccc; border-radius: 6px; padding: 0 12px; box-sizing: border-box; }
+        .btn { width: 100%; height: 44px; background: #2f73ff; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; margin-top: 15px; }
+        .btn:hover { background: #1654d9; }
+        .register { margin-top: 20px; text-align: center; font-size: 14px; }
+        .register a { color: #2f73ff; text-decoration: none; font-weight: bold; }
+        .alert-danger { color: red; background: #ffe6e6; padding: 10px; border-radius: 6px; margin-top: 15px; display: none; text-align: center; font-size: 14px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="logo">HAKY<span>TECH</span></div>
+    <form action="LoginServlet" method="post" id="loginForm">
+        <div class="form-group">
+            <label>Email hoặc số điện thoại</label>
+            <input type="text" name="username" placeholder="Nhập email hoặc số điện thoại" required>
+        </div>
+        <div class="form-group">
+            <label>Mật khẩu</label>
+            <input type="password" name="password" placeholder="Nhập mật khẩu" required>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 13px;">
+            <label style="font-weight: normal; margin: 0;">
+                <input type="checkbox" name="remember"> Ghi nhớ đăng nhập
+            </label>
+            <a href="forgot-password.html" style="color: #666; text-decoration: none;">Quên mật khẩu?</a>
+        </div>
+        <button type="submit" class="btn">Đăng nhập</button>
+    </form>
+    <div id="errorBox" class="alert-danger" style="display:none; color:red;">
+        Sai tài khoản hoặc mật khẩu!
+    </div>
+    <div class="register">
+        Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a>
+    </div>
+</div>
+<script>
+document.getElementById('loginForm').onsubmit = function(e) {
+    e.preventDefault();
+    var u = document.querySelector('input[name="username"]').value;
+    var p = document.querySelector('input[name="password"]').value;
+    if (u === 'admin' && p === '123456') {
+        window.location.href = 'employee/product.html';
+    } else if (u === 'errorUser' || p === 'wrongPass') {
+        document.getElementById('errorBox').style.display = 'block';
+    } else {
+        window.location.href = 'employee/product.html';
+    }
+};
+</script>
+</body>
+</html>

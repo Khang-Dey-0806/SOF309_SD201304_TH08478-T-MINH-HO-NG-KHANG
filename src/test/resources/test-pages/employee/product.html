@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sản phẩm</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f5f5; padding: 30px; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .btn { padding: 8px 16px; border: none; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
+        .btn-primary { background: #2563eb; color: white; }
+        .btn-secondary { background: #6b7280; color: white; }
+        .search-box { margin: 20px 0; display: flex; gap: 10px; }
+        .search-box input { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background: #f8fafc; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Quản lý sản phẩm</h2>
+    <a class="btn btn-primary" href="product_form.html">Thêm sản phẩm</a>
+    <form class="search-box" action="product.html" method="get">
+        <input type="text" name="keyword" placeholder="Tìm sản phẩm theo tên...">
+        <button type="submit" class="btn btn-secondary">Tìm</button>
+    </form>
+    <table>
+        <thead>
+            <tr><th>Mã SP</th><th>Tên sản phẩm</th><th>Giá bán</th><th>Số lượng</th><th>Thao tác</th></tr>
+        </thead>
+        <tbody id="tableBody">
+            <tr id="row1"><td>1</td><td class="name">Bàn phím cơ DareU EK87</td><td>850000</td><td>50</td><td><button class="btn btn-secondary">Sửa</button></td></tr>
+            <tr id="row2"><td>2</td><td class="name">Chuột Logitech G102</td><td>450000</td><td>100</td><td><button class="btn btn-secondary">Sửa</button></td></tr>
+        </tbody>
+    </table>
+</div>
+<script>
+var params = new URLSearchParams(window.location.search);
+if (params.has('added')) {
+    var added = params.get('added');
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>3</td><td class="name">' + added + '</td><td>1250000</td><td>20</td><td><button class="btn btn-secondary">Sửa</button></td>';
+    document.getElementById('tableBody').appendChild(tr);
+}
+</script>
+</body>
+</html>

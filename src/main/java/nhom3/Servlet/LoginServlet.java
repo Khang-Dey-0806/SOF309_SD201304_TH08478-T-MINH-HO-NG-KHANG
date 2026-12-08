@@ -3,6 +3,7 @@ package nhom3.Servlet;
 import java.io.IOException;
 
 import org.hibernate.Session;
+import org.hibernate.SessionFactory;
 import org.hibernate.query.Query;
 
 import jakarta.servlet.ServletException;
@@ -24,6 +25,23 @@ public class LoginServlet extends HttpServlet {
     private static final long serialVersionUID = 1L;
 
     private NhatkyDao nhatkyDao = new NhatkyDao();
+    private SessionFactory sessionFactory;
+
+    // Dependency Injection tối thiểu cho Unit Test
+    public void setNhatkyDao(NhatkyDao nhatkyDao) {
+        this.nhatkyDao = nhatkyDao;
+    }
+
+    public void setSessionFactory(SessionFactory sessionFactory) {
+        this.sessionFactory = sessionFactory;
+    }
+
+    protected Session openSession() {
+        if (sessionFactory != null) {
+            return sessionFactory.openSession();
+        }
+        return HibernateUtils.getSessionFactory().openSession();
+    }
 
     @Override
     protected void doPost(HttpServletRequest request,
@@ -35,7 +53,7 @@ public class LoginServlet extends HttpServlet {
         String username = request.getParameter("username");
         String password = request.getParameter("password");
 
-        Session session = HibernateUtils.getSessionFactory().openSession();
+        Session session = openSession();
 
         try {
 

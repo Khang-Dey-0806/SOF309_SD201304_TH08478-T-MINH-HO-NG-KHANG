@@ -3,6 +3,7 @@
 	import java.io.IOException;
 	
 	import org.hibernate.Session;
+	import org.hibernate.SessionFactory;
 	import org.hibernate.Transaction;
 	
 	import jakarta.servlet.ServletException;
@@ -17,6 +18,19 @@
 	@WebServlet("/VerifyRegisterOtpServlet")
 		public class VerifyRegisterOtpServlet
 		        extends HttpServlet {
+	
+		    private SessionFactory sessionFactory;
+
+		    public void setSessionFactory(SessionFactory sessionFactory) {
+		        this.sessionFactory = sessionFactory;
+		    }
+
+		    protected Session openSession() {
+		        if (sessionFactory != null) {
+		            return sessionFactory.openSession();
+		        }
+		        return HibernateUtils.getSessionFactory().openSession();
+		    }
 	
 		    @Override
 		    protected void doPost(
@@ -101,10 +115,7 @@
 	
 		            user.setTrangThai(true);
 	
-		            Session hSession =
-		                    HibernateUtils
-		                    .getSessionFactory()
-		                    .openSession();
+		            Session hSession = openSession();
 	
 		            Transaction tx =
 		                    hSession.beginTransaction();

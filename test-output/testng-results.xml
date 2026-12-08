@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-02T15:35:33 GMT+07:00" name="SOF309 UI Tests" finished-at="2026-12-02T15:35:42 GMT+07:00" duration-ms="9708">
+    <groups>
+      <group name="regression">
+        <method signature="TestNgLoginTest.testLoginWithAccounts(java.lang.String,java.lang.String,boolean)[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" name="testLoginWithAccounts" class="com.poly.sof309.ui.tests.TestNgLoginTest"/>
+        <method signature="TestNgProductTest.testSearchProduct()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" name="testSearchProduct" class="com.poly.sof309.ui.tests.TestNgProductTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="TestNgLoginTest.testLoginFormDisplay()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" name="testLoginFormDisplay" class="com.poly.sof309.ui.tests.TestNgLoginTest"/>
+        <method signature="TestNgLoginTest.testLoginWithAccounts(java.lang.String,java.lang.String,boolean)[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" name="testLoginWithAccounts" class="com.poly.sof309.ui.tests.TestNgLoginTest"/>
+        <method signature="TestNgProductTest.testProductListLoads()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" name="testProductListLoads" class="com.poly.sof309.ui.tests.TestNgProductTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-02T15:35:33 GMT+07:00" name="Smoke and Regression" finished-at="2026-12-02T15:35:42 GMT+07:00" duration-ms="9708">
+      <class name="com.poly.sof309.ui.tests.TestNgLoginTest">
+        <test-method is-config="true" signature="configureTestApplication()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:33 GMT+07:00" name="configureTestApplication" finished-at="2026-12-02T15:35:33 GMT+07:00" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureTestApplication -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:33 GMT+07:00" name="startBrowser" finished-at="2026-12-02T15:35:34 GMT+07:00" duration-ms="1419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginFormDisplay()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:34 GMT+07:00" name="testLoginFormDisplay" finished-at="2026-12-02T15:35:34 GMT+07:00" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFormDisplay -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:34 GMT+07:00" name="stopBrowser" finished-at="2026-12-02T15:35:35 GMT+07:00" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:35 GMT+07:00" name="startBrowser" finished-at="2026-12-02T15:35:35 GMT+07:00" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginWithAccounts(java.lang.String,java.lang.String,boolean)[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:35 GMT+07:00" name="testLoginWithAccounts" data-provider="loginAccounts" finished-at="2026-12-02T15:35:36 GMT+07:00" depends-on-methods="com.poly.sof309.ui.tests.TestNgLoginTest.testLoginFormDisplay" duration-ms="631" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithAccounts -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:36 GMT+07:00" name="stopBrowser" finished-at="2026-12-02T15:35:36 GMT+07:00" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:36 GMT+07:00" name="startBrowser" finished-at="2026-12-02T15:35:37 GMT+07:00" duration-ms="739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginWithAccounts(java.lang.String,java.lang.String,boolean)[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:37 GMT+07:00" name="testLoginWithAccounts" data-provider="loginAccounts" finished-at="2026-12-02T15:35:38 GMT+07:00" depends-on-methods="com.poly.sof309.ui.tests.TestNgLoginTest.testLoginFormDisplay" duration-ms="630" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrongPass]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithAccounts -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:38 GMT+07:00" name="stopBrowser" finished-at="2026-12-02T15:35:38 GMT+07:00" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:38 GMT+07:00" name="startBrowser" finished-at="2026-12-02T15:35:39 GMT+07:00" duration-ms="777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testLoginWithAccounts(java.lang.String,java.lang.String,boolean)[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:39 GMT+07:00" name="testLoginWithAccounts" data-provider="loginAccounts" finished-at="2026-12-02T15:35:39 GMT+07:00" depends-on-methods="com.poly.sof309.ui.tests.TestNgLoginTest.testLoginFormDisplay" duration-ms="619" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[errorUser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithAccounts -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgLoginTest@3b48d298]" started-at="2026-12-02T15:35:39 GMT+07:00" name="stopBrowser" finished-at="2026-12-02T15:35:40 GMT+07:00" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.poly.sof309.ui.tests.TestNgLoginTest -->
+      <class name="com.poly.sof309.ui.tests.TestNgProductTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" started-at="2026-12-02T15:35:40 GMT+07:00" name="startBrowser" finished-at="2026-12-02T15:35:40 GMT+07:00" duration-ms="860" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testProductListLoads()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" started-at="2026-12-02T15:35:40 GMT+07:00" name="testProductListLoads" finished-at="2026-12-02T15:35:41 GMT+07:00" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductListLoads -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" started-at="2026-12-02T15:35:41 GMT+07:00" name="stopBrowser" finished-at="2026-12-02T15:35:41 GMT+07:00" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" started-at="2026-12-02T15:35:41 GMT+07:00" name="startBrowser" finished-at="2026-12-02T15:35:42 GMT+07:00" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testSearchProduct()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" started-at="2026-12-02T15:35:42 GMT+07:00" name="testSearchProduct" finished-at="2026-12-02T15:35:42 GMT+07:00" depends-on-methods="com.poly.sof309.ui.tests.TestNgProductTest.testProductListLoads" duration-ms="489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchProduct -->
+        <test-method is-config="true" signature="stopBrowser()[pri:0, instance:com.poly.sof309.ui.tests.TestNgProductTest@735bacaa]" started-at="2026-12-02T15:35:42 GMT+07:00" name="stopBrowser" finished-at="2026-12-02T15:35:42 GMT+07:00" duration-ms="162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopBrowser -->
+      </class> <!-- com.poly.sof309.ui.tests.TestNgProductTest -->
+    </test> <!-- Smoke and Regression -->
+  </suite> <!-- SOF309 UI Tests -->
+</testng-results>

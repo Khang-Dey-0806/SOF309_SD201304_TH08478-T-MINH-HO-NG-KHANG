@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="SOF309 UI Tests" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="com.poly.sof309.ui.tests.TestNgListener"/>
+    </listeners>
+    <test name="Smoke and Regression">
+        <classes>
+            <class name="com.poly.sof309.ui.tests.TestNgLoginTest"/>
+            <class name="com.poly.sof309.ui.tests.TestNgProductTest"/>
+        </classes>
+    </test>
+</suite>
+ 
